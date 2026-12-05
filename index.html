@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal academic portfolio of Altynai Rgalbekova — Java Backend Developer & KBTU Information Systems student." />
+  <title>Altynai Rgalbekova — Java Backend Developer & KBTU IS Student</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace']
+          },
+          colors: {
+            accent: '#0f766e'
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased leading-relaxed">
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-neutral-200">
+    <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#about" class="flex items-center gap-3" aria-label="Altynai Rgalbekova — home">
+        <span class="w-9 h-9 rounded-lg bg-neutral-900 text-white font-mono text-sm font-semibold flex items-center justify-center" aria-hidden="true">AR</span>
+        <span class="font-semibold tracking-tight hidden sm:block">Altynai Rgalbekova</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center gap-5" aria-label="Main navigation">
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+        <a href="#hobbies" class="nav-link" data-i18n="nav.hobbies">Hobbies &amp; Plans</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <!-- Language switcher: always visible, outside the mobile menu -->
+        <div class="flex items-center rounded-full border border-neutral-200 p-0.5 font-mono text-xs" role="group" aria-label="Language switcher">
+          <button type="button" data-lang-button="kk" class="lang-btn" aria-pressed="false">KZ</button>
+          <span class="text-neutral-300" aria-hidden="true">|</span>
+          <button type="button" data-lang-button="ru" class="lang-btn" aria-pressed="false">RU</button>
+          <span class="text-neutral-300" aria-hidden="true">|</span>
+          <button type="button" data-lang-button="en" class="lang-btn" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Mobile burger -->
+        <button type="button" id="menu-toggle" class="md:hidden p-2 rounded-md hover:bg-neutral-100 transition-colors" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu" class="w-5 h-5 menu-icon-open"></i>
+          <i data-lucide="x" class="w-5 h-5 hidden menu-icon-close"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav (collapsible) -->
+    <nav id="mobile-menu" class="hidden md:hidden border-t border-neutral-200 bg-white px-6 py-4" aria-label="Mobile navigation">
+      <ul class="flex flex-col gap-1">
+        <li><a href="#about" class="mobile-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" class="mobile-link" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#experience" class="mobile-link" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#projects" class="mobile-link" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#education" class="mobile-link" data-i18n="nav.education">Education</a></li>
+        <li><a href="#hobbies" class="mobile-link" data-i18n="nav.hobbies">Hobbies &amp; Plans</a></li>
+        <li><a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6">
+
+    <!-- ================= HERO / ABOUT ================= -->
+    <section id="about" class="pt-20 pb-16 scroll-mt-20">
+      <div class="fade-in">
+        <p class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-neutral-500 border border-neutral-200 rounded-full px-3 py-1">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+          <span data-i18n="hero.location">Almaty, Kazakhstan</span>
+        </p>
+        <h1 class="mt-6 text-4xl sm:text-5xl font-bold tracking-tight" data-i18n="hero.name">Altynai Rgalbekova</h1>
+        <p class="mt-4 text-lg font-medium text-neutral-700" data-i18n="hero.role">Java Backend Developer &amp; B.Sc. Information Systems Student at KBTU</p>
+        <p class="mt-6 text-neutral-600" data-i18n="hero.bio"></p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#experience" class="inline-flex items-center gap-2 rounded-lg bg-neutral-900 text-white px-5 py-2.5 text-sm font-medium hover:bg-neutral-700 transition-colors">
+            <span data-i18n="hero.cta1">View Experience &amp; Projects</span>
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-lg border border-neutral-300 px-5 py-2.5 text-sm font-medium hover:border-neutral-900 transition-colors">
+            <span data-i18n="hero.cta2">Contact Me</span>
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.skills">Skills</h2>
+
+        <div class="mt-8 space-y-8">
+          <div>
+            <h3 class="group-label" data-i18n="skills.hard">Hard Skills</h3>
+            <ul class="badge-list">
+              <li class="badge" data-i18n="skills.hardItems.0">Java</li>
+              <li class="badge" data-i18n="skills.hardItems.1">Spring Framework</li>
+              <li class="badge" data-i18n="skills.hardItems.2">OOP</li>
+              <li class="badge" data-i18n="skills.hardItems.3">PostgreSQL</li>
+              <li class="badge" data-i18n="skills.hardItems.4">REST API</li>
+              <li class="badge" data-i18n="skills.hardItems.5">Hibernate</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="group-label" data-i18n="skills.tools">Tools</h3>
+            <ul class="badge-list">
+              <li class="badge" data-i18n="skills.toolItems.0">Git</li>
+              <li class="badge" data-i18n="skills.toolItems.1">Docker</li>
+              <li class="badge" data-i18n="skills.toolItems.2">RabbitMQ</li>
+              <li class="badge" data-i18n="skills.toolItems.3">Redis</li>
+              <li class="badge" data-i18n="skills.toolItems.4">Postman</li>
+              <li class="badge" data-i18n="skills.toolItems.5">Prometheus</li>
+              <li class="badge" data-i18n="skills.toolItems.6">Grafana</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="group-label" data-i18n="skills.soft">Soft Skills</h3>
+            <ul class="badge-list">
+              <li class="badge" data-i18n="skills.softItems.0">Communication</li>
+              <li class="badge" data-i18n="skills.softItems.1">Teamwork</li>
+              <li class="badge" data-i18n="skills.softItems.2">Critical Thinking</li>
+              <li class="badge" data-i18n="skills.softItems.3">Adaptability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.experience">Experience</h2>
+
+        <article class="card mt-8">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold text-lg tracking-tight" data-i18n="exp.exp1.company">Alatau City Bank — Backend Java Development</h3>
+          </div>
+          <p class="mt-1 font-mono text-xs text-neutral-500" data-i18n="exp.exp1.meta">June 2026 – October 2026 | Almaty, Kazakhstan</p>
+          <ul class="bullet-list mt-4">
+            <li data-i18n="exp.exp1.b1"></li>
+            <li data-i18n="exp.exp1.b2"></li>
+            <li data-i18n="exp.exp1.b3"></li>
+            <li data-i18n="exp.exp1.b4"></li>
+          </ul>
+        </article>
+
+        <article class="card mt-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold text-lg tracking-tight" data-i18n="exp.exp2.company">One Technologies — Junior Backend Java Development</h3>
+          </div>
+          <p class="mt-1 font-mono text-xs text-neutral-500" data-i18n="exp.exp2.meta">November 2025 – May 2026 | Almaty, Kazakhstan</p>
+          <ul class="bullet-list mt-4">
+            <li data-i18n="exp.exp2.b1"></li>
+            <li data-i18n="exp.exp2.b2"></li>
+            <li data-i18n="exp.exp2.b3"></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.projects">Projects</h2>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-2">
+          <article class="card h-full flex flex-col">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-semibold tracking-tight">Banking Backend Platform</h3>
+              <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer" class="shrink-0 p-1 rounded-md text-neutral-400 hover:text-neutral-900 transition-colors" aria-label="GitLab repository">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <p class="mt-1 font-mono text-xs text-accent" data-i18n="projects.p1.type">Personal Project</p>
+            <p class="mt-3 text-sm text-neutral-600 grow" data-i18n="projects.p1.desc"></p>
+            <ul class="badge-list mt-4">
+              <li class="badge badge-sm">Java 21</li>
+              <li class="badge badge-sm">Spring Boot</li>
+              <li class="badge badge-sm">Spring Data JPA</li>
+              <li class="badge badge-sm">PostgreSQL</li>
+              <li class="badge badge-sm">REST API</li>
+              <li class="badge badge-sm">Jackson</li>
+              <li class="badge badge-sm">Maven</li>
+              <li class="badge badge-sm">RabbitMQ</li>
+              <li class="badge badge-sm">Redis</li>
+              <li class="badge badge-sm">Docker</li>
+            </ul>
+          </article>
+
+          <article class="card h-full flex flex-col">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-semibold tracking-tight">Online Doctor Appointment System</h3>
+              <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer" class="shrink-0 p-1 rounded-md text-neutral-400 hover:text-neutral-900 transition-colors" aria-label="GitHub repository">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <p class="mt-1 font-mono text-xs text-accent" data-i18n="projects.p2.type">Academic Team Project</p>
+            <p class="mt-3 text-sm text-neutral-600 grow" data-i18n="projects.p2.desc"></p>
+            <ul class="badge-list mt-4">
+              <li class="badge badge-sm">Python</li>
+              <li class="badge badge-sm">Django REST Framework</li>
+              <li class="badge badge-sm">Angular</li>
+              <li class="badge badge-sm">PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="card h-full flex flex-col">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-semibold tracking-tight">NoRetake — Student Tutoring Platform</h3>
+              <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer" class="shrink-0 p-1 rounded-md text-neutral-400 hover:text-neutral-900 transition-colors" aria-label="GitHub repository">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <p class="mt-1 font-mono text-xs text-accent" data-i18n="projects.p3.type">Academic Team Project</p>
+            <p class="mt-3 text-sm text-neutral-600 grow" data-i18n="projects.p3.desc"></p>
+            <ul class="badge-list mt-4">
+              <li class="badge badge-sm">Python</li>
+              <li class="badge badge-sm">Django REST Framework</li>
+              <li class="badge badge-sm">Angular</li>
+            </ul>
+          </article>
+
+          <article class="card h-full flex flex-col">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="font-semibold tracking-tight">Smart Campus Room Availability Checker</h3>
+              <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer" class="shrink-0 p-1 rounded-md text-neutral-400 hover:text-neutral-900 transition-colors" aria-label="GitHub repository">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <p class="mt-1 font-mono text-xs text-accent" data-i18n="projects.p4.type">Academic Project</p>
+            <p class="mt-3 text-sm text-neutral-600 grow" data-i18n="projects.p4.desc"></p>
+            <ul class="badge-list mt-4">
+              <li class="badge badge-sm">React</li>
+              <li class="badge badge-sm">TypeScript</li>
+              <li class="badge badge-sm">Vite</li>
+              <li class="badge badge-sm">Vitest</li>
+              <li class="badge badge-sm">Bolt.new</li>
+              <li class="badge badge-sm">AI-Assisted Development</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.education">Education</h2>
+
+        <div class="mt-8 space-y-6">
+          <article class="card">
+            <div class="flex items-start gap-3">
+              <i data-lucide="graduation-cap" class="w-5 h-5 mt-1 text-neutral-400 shrink-0"></i>
+              <div>
+                <h3 class="font-semibold tracking-tight" data-i18n="edu.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+                <p class="mt-1 text-sm text-neutral-600">
+                  <span data-i18n="edu.kbtu.degree">Bachelor's Degree in Information Systems</span>
+                  <span class="font-mono text-xs text-neutral-400"> · <span data-i18n="edu.kbtu.period">2024 – 2028</span></span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="flex items-start gap-3">
+              <i data-lucide="school" class="w-5 h-5 mt-1 text-neutral-400 shrink-0"></i>
+              <div>
+                <h3 class="font-semibold tracking-tight" data-i18n="edu.school.name">Tursabekov Secondary School</h3>
+                <p class="mt-1 text-sm text-neutral-600">
+                  <span data-i18n="edu.school.degree">Secondary Education</span>
+                  <span class="font-mono text-xs text-neutral-400"> · <span data-i18n="edu.school.period">Graduated 2024</span></span>
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="group-label mt-10" data-i18n="edu.subjectsHeading">Completed Subjects</h3>
+        <ol class="mt-4 space-y-4">
+          <li class="card">
+            <h4 class="font-mono text-sm font-semibold" data-i18n="edu.s1.name">Software Engineering</h4>
+            <p class="mt-1 text-sm text-neutral-600" data-i18n="edu.s1.desc"></p>
+          </li>
+          <li class="card">
+            <h4 class="font-mono text-sm font-semibold" data-i18n="edu.s2.name">Computer Networks &amp; Cybersecurity (Cisco NetAcad)</h4>
+            <p class="mt-1 text-sm text-neutral-600" data-i18n="edu.s2.desc"></p>
+          </li>
+          <li class="card">
+            <h4 class="font-mono text-sm font-semibold" data-i18n="edu.s3.name">Object-Oriented Programming &amp; Databases</h4>
+            <p class="mt-1 text-sm text-neutral-600" data-i18n="edu.s3.desc"></p>
+          </li>
+          <li class="card">
+            <h4 class="font-mono text-sm font-semibold" data-i18n="edu.s4.name">Business Intelligence</h4>
+            <p class="mt-1 text-sm text-neutral-600" data-i18n="edu.s4.desc"></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= HOBBIES & PLANS ================= -->
+    <section id="hobbies" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.hobbies">Hobbies &amp; Plans</h2>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-3">
+          <article class="card h-full">
+            <i data-lucide="award" class="w-5 h-5 text-neutral-400"></i>
+            <h3 class="mt-3 font-semibold text-sm" data-i18n="hobbies.achievementsLabel">Achievements</h3>
+            <p class="mt-2 text-sm text-neutral-600" data-i18n="hobbies.achievements"></p>
+          </article>
+          <article class="card h-full">
+            <i data-lucide="heart" class="w-5 h-5 text-neutral-400"></i>
+            <h3 class="mt-3 font-semibold text-sm" data-i18n="hobbies.hobbiesLabel">Hobbies</h3>
+            <p class="mt-2 text-sm text-neutral-600" data-i18n="hobbies.hobbies"></p>
+          </article>
+          <article class="card h-full">
+            <i data-lucide="rocket" class="w-5 h-5 text-neutral-400"></i>
+            <h3 class="mt-3 font-semibold text-sm" data-i18n="hobbies.plansLabel">Future Plans</h3>
+            <p class="mt-2 text-sm text-neutral-600" data-i18n="hobbies.plans"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-16 border-t border-neutral-200 scroll-mt-20">
+      <div class="fade-in">
+        <h2 class="section-title" data-i18n="nav.contact">Contact</h2>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer" class="card flex items-center gap-3 hover:border-neutral-900 transition-colors">
+            <i data-lucide="github" class="w-5 h-5 text-neutral-500"></i>
+            <span class="text-sm font-medium">GitHub</span>
+          </a>
+          <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer" class="card flex items-center gap-3 hover:border-neutral-900 transition-colors">
+            <i data-lucide="gitlab" class="w-5 h-5 text-neutral-500"></i>
+            <span class="text-sm font-medium">GitLab</span>
+          </a>
+          <a href="mailto:altynaiserikqyzyy@gmail.com" class="card flex items-center gap-3 hover:border-neutral-900 transition-colors">
+            <i data-lucide="mail" class="w-5 h-5 text-neutral-500 shrink-0"></i>
+            <span class="text-sm font-medium break-all">altynaiserikqyzyy@gmail.com</span>
+          </a>
+        </div>
+
+        <div class="mt-10 grid gap-10 md:grid-cols-2">
+          <form id="contact-form" novalidate class="space-y-5">
+            <div>
+              <label for="name" class="field-label" data-i18n="contact.nameLabel">Name</label>
+              <input type="text" id="name" name="name" class="field-input" data-i18n-placeholder="contact.namePlaceholder" placeholder="Your name" autocomplete="name" />
+              <p id="name-error" class="error-msg mt-1.5" aria-live="polite"></p>
+            </div>
+            <div>
+              <label for="message" class="field-label" data-i18n="contact.messageLabel">Message</label>
+              <textarea id="message" name="message" rows="5" class="field-input" data-i18n-placeholder="contact.messagePlaceholder" placeholder="Your message"></textarea>
+              <p id="message-error" class="error-msg mt-1.5" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="inline-flex items-center gap-2 rounded-lg bg-neutral-900 text-white px-5 py-2.5 text-sm font-medium hover:bg-neutral-700 transition-colors">
+              <span data-i18n="contact.send">Send via Email</span>
+              <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </form>
+
+          <div class="space-y-6">
+            <div>
+              <p class="field-label" data-i18n="contact.emailLabel">Email</p>
+              <div class="mt-2 flex flex-wrap items-center gap-3">
+                <code class="font-mono text-sm bg-neutral-100 rounded-md px-3 py-2">altynaiserikqyzyy@gmail.com</code>
+                <button type="button" id="copy-email" class="inline-flex items-center gap-2 rounded-lg border border-neutral-300 px-4 py-2 text-sm font-medium hover:border-neutral-900 transition-colors">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                  <span data-i18n="contact.copy">Copy Email</span>
+                </button>
+              </div>
+              <p id="copy-feedback" class="text-sm text-accent mt-2" aria-live="polite"></p>
+            </div>
+            <p class="text-xs text-neutral-500 leading-relaxed border-l-2 border-neutral-200 pl-4" data-i18n="contact.privacy"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="border-t border-neutral-200 py-8">
+    <div class="max-w-3xl mx-auto px-6 flex flex-wrap items-center justify-between gap-4">
+      <p class="text-xs text-neutral-500" data-i18n="footer.rights">© 2026 Altynai Rgalbekova</p>
+      <a href="#about" class="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-500 hover:text-neutral-900 transition-colors">
+        <span data-i18n="footer.top">Back to top</span>
+        <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
