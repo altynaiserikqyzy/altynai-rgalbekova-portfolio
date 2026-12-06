@@ -17,7 +17,8 @@ export const TRANSLATIONS = {
       engineering: "Engineering",
       academics: "Academics",
       beyond: "Beyond Code",
-      contact: "Get in Touch"
+      contact: "Get in Touch",
+      back: "Back"
     },
     theme: { toDark: "Switch to dark theme", toLight: "Switch to light theme" },
     footer: { rights: "© 2026 Altynai Rgalbekova. Personal portfolio." },
@@ -387,7 +388,8 @@ export const TRANSLATIONS = {
       engineering: "Инженерия",
       academics: "Образование",
       beyond: "Вне кода",
-      contact: "Связаться"
+      contact: "Связаться",
+      back: "Назад"
     },
     theme: { toDark: "Включить тёмную тему", toLight: "Включить светлую тему" },
     footer: { rights: "© 2026 Алтынай Ргалбекова. Персональное портфолио." },
@@ -752,7 +754,8 @@ export const TRANSLATIONS = {
       engineering: "Инженерия",
       academics: "Білім",
       beyond: "Кодтан тыс",
-      contact: "Байланысу"
+      contact: "Байланысу",
+      back: "Артқа"
     },
     theme: { toDark: "Қараңғы тақырыпқа ауысу", toLight: "Ашық тақырыпқа ауысу" },
     footer: { rights: "© 2026 Алтынай Рғалбекова. Жеке портфолио." },

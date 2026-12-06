@@ -112,6 +112,56 @@ function initBackToTop() {
   });
 }
 
+function pageScrollKey() {
+  return "portfolio:scroll:" + window.location.pathname + window.location.search;
+}
+
+function initScrollRestoration() {
+  const restoreKey = "portfolio:restore-scroll";
+
+  function savePosition() {
+    try {
+      window.sessionStorage.setItem(pageScrollKey(), String(window.scrollY || document.documentElement.scrollTop || 0));
+    } catch (e) { /* scroll restoration is optional when storage is unavailable */ }
+  }
+
+  window.addEventListener("pagehide", savePosition);
+  window.addEventListener("pageshow", function () {
+    let shouldRestore = false;
+    let savedPosition = null;
+    try {
+      shouldRestore = window.sessionStorage.getItem(restoreKey) === "1";
+      window.sessionStorage.removeItem(restoreKey);
+      if (shouldRestore) {
+        savedPosition = window.sessionStorage.getItem(pageScrollKey());
+        window.sessionStorage.removeItem(pageScrollKey());
+      }
+    } catch (e) { /* browser history still restores its native scroll position */ }
+
+    if (!shouldRestore || savedPosition === null) return;
+    const top = Number(savedPosition);
+    if (!Number.isFinite(top) || top < 0) return;
+    requestAnimationFrame(function () {
+      window.scrollTo({ top: top, behavior: motionIsReduced() ? "auto" : "smooth" });
+    });
+  });
+}
+
+function initPageBackButton() {
+  document.querySelectorAll("[data-page-back]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      if (window.history.length > 1) {
+        try {
+          window.sessionStorage.setItem("portfolio:restore-scroll", "1");
+        } catch (e) { /* history navigation remains available without storage */ }
+        window.history.back();
+      } else {
+        window.location.assign("/index.html");
+      }
+    });
+  });
+}
+
 function initImageFallbacks() {
   document.querySelectorAll("img").forEach(function (image) {
     function markMissing() { image.classList.add("is-missing"); }
@@ -126,6 +176,8 @@ function init() {
   markActiveLink();
   initScrollProgress();
   initReveal();
+  initScrollRestoration();
+  initPageBackButton();
   initBackToTop();
   initImageFallbacks();
   if (window.lucide) window.lucide.createIcons();
