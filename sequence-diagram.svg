@@ -1,0 +1,105 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 867.31 517" width="867.31" height="517" id="me18659__root" data-diagram-type="sequence">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--dashed .m-path,.mercat .m-edge--dashed{stroke-dasharray:5 4}.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#me18659__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#me18659__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#me18659__root .seq-actor-icon-bg{fill:none;stroke:var(--m-line);stroke-width:1.5px}#me18659__root .seq-actor-icon-line{fill:none;stroke:var(--m-line);stroke-width:1.5px}#me18659__root .seq-lifeline&gt;.m-path{fill:none;stroke:var(--m-line);stroke-width:0.75px;stroke-dasharray:6 4}</style>
+  <g class="mercat mercat-sequence">
+    <defs>
+      <marker id="me18659__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="seq-lifeline">
+        <line x1="70" y1="92.45" x2="70" y2="424.55" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="282.32" y1="70" x2="282.32" y2="424.55" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="519.46" y1="70" x2="519.46" y2="424.55" class="m-path"/>
+      </g>
+      <g class="seq-lifeline">
+        <line x1="750.37" y1="70" x2="750.37" y2="424.55" class="m-path"/>
+      </g>
+      <g class="m-node m-edge" id="me18659__edge__Visitor__Page__0" data-role="connector">
+        <path d="M 70 131.75 L 282.32 131.75" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="176.16" y="119.6" class="m-label t-edge" text-anchor="middle">Click language (KK / RU / EN)</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="me18659__edge__Page__Storage__0" data-role="connector">
+        <path d="M 282.32 175.05 L 519.46 175.05" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="400.89" y="162.9" class="m-label t-edge" text-anchor="middle">Save portfolio-lang</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="me18659__edge__Page__Visitor__0" data-role="connector">
+        <path d="M 282.32 218.35 L 70 218.35" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="176.16" y="206.2" class="m-label t-edge" text-anchor="middle">Update UI copy &amp; lang attribute</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="me18659__edge__Visitor__Page__1" data-role="connector">
+        <path d="M 70 261.65 L 282.32 261.65" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="176.16" y="249.5" class="m-label t-edge" text-anchor="middle">Open book or gallery item</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="me18659__edge__Page__Modal__0" data-role="connector">
+        <path d="M 282.32 304.95 L 750.37 304.95" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="400.89" y="292.8" class="m-label t-edge" text-anchor="middle">Render modal &amp; trap/manage focus</text>
+        </g>
+      </g>
+      <g class="m-node m-edge" id="me18659__edge__Visitor__Modal__0" data-role="connector">
+        <path d="M 70 348.25 L 750.37 348.25" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="176.16" y="336.1" class="m-label t-edge" text-anchor="middle">Press Escape or Next/Prev</text>
+        </g>
+      </g>
+      <g class="m-node m-edge m-edge--dashed" id="me18659__edge__Modal__Visitor__0" data-role="connector">
+        <path d="M 750.37 391.55 L 70 391.55" class="m-path" marker-end="url(#me18659__mk-arrow)"/>
+        <g class="m-edge-label">
+          <text x="634.91" y="379.4" class="m-label t-edge" text-anchor="middle">Navigate or close &amp; restore focus</text>
+        </g>
+      </g>
+      <g class="m-node m-node--actor seq-actor" id="me18659__node__Visitor" data-role="actor">
+        <circle cx="70" cy="50" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="70" cy="47" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 60.44 59.53 C 62.63 57.56, 66.1 56, 70 56 C 73.9 56, 77.37 57.56, 79.56 59.53" class="m-path seq-actor-icon-line"/>
+        <text x="70" y="84" class="m-label t-label" text-anchor="middle">Visitor</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="me18659__node__Page" data-role="actor">
+        <rect x="168.46" y="30" width="227.72" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="282.32" y="50" class="m-label t-label" text-anchor="middle">HTML Page (i18n / features)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="me18659__node__Storage" data-role="actor">
+        <rect x="457.4" y="30" width="124.12" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="519.46" y="50" class="m-label t-label" text-anchor="middle">localStorage</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor" id="me18659__node__Modal" data-role="actor">
+        <rect x="663.42" y="30" width="173.89" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="750.37" y="50" class="m-label t-label" text-anchor="middle">Book/Gallery Modal</text>
+      </g>
+      <g class="m-node m-node--actor seq-actor">
+        <circle cx="70" cy="444.55" r="13.5" class="m-shape seq-actor-icon-bg"/>
+        <circle cx="70" cy="441.55" r="4.5" class="m-path seq-actor-icon-line"/>
+        <path d="M 60.44 454.08 C 62.63 452.11, 66.1 450.55, 70 450.55 C 73.9 450.55, 77.37 452.11, 79.56 454.08" class="m-path seq-actor-icon-line"/>
+        <text x="70" y="478.55" class="m-label t-label" text-anchor="middle">Visitor</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="168.46" y="424.55" width="227.72" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="282.32" y="444.55" class="m-label t-label" text-anchor="middle">HTML Page (i18n / features)</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="457.4" y="424.55" width="124.12" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="519.46" y="444.55" class="m-label t-label" text-anchor="middle">localStorage</text>
+      </g>
+      <g class="m-node m-node--round-rect seq-actor">
+        <rect x="663.42" y="424.55" width="173.89" height="40" rx="4" ry="4" class="m-shape"/>
+        <text x="750.37" y="444.55" class="m-label t-label" text-anchor="middle">Book/Gallery Modal</text>
+      </g>
+    </g>
+  </g>
+</svg>

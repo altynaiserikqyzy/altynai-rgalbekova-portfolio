@@ -1,0 +1,36 @@
+flowchart LR
+    subgraph Pages["Multi-Page HTML Entrypoints"]
+        IDX[index.html]
+        ENG[engineering.html]
+        ACD[academics.html]
+        BYD[beyond-code.html]
+    end
+
+    subgraph JS["Modular ES Scripts"]
+        MAIN[main.js]
+        I18N[i18n.js]
+        TR[translations.js]
+        THM[theme.js]
+        UI[ui.js]
+        FTR[features.js]
+    end
+
+    subgraph CSS["Stylesheets"]
+        TOK[tokens.css]
+        LAY[layout.css]
+        ANI[animations.css]
+    end
+
+    LS[(localStorage: lang & theme)]
+
+    Pages --> MAIN
+    MAIN --> I18N
+    MAIN --> THM
+    MAIN --> UI
+    MAIN --> FTR
+    I18N --> TR
+    I18N --> LS
+    THM --> LS
+    Pages --> TOK
+    Pages --> LAY
+    Pages --> ANI

@@ -1,0 +1,13 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as HTML Page (i18n / features)
+    participant Storage as localStorage
+    participant Modal as Book/Gallery Modal
+
+    Visitor->>Page: Click language (KK / RU / EN)
+    Page->>Storage: Save portfolio-lang
+    Page-->>Visitor: Update UI copy & lang attribute
+    Visitor->>Page: Open book or gallery item
+    Page->>Modal: Render modal & trap/manage focus
+    Visitor->>Modal: Press Escape or Next/Prev
+    Modal-->>Visitor: Navigate or close & restore focus
