@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-page="beyond" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Beloved places, classic books, cinema, music, crafts, and family life of Altynai Rgalbekova." />
+  <title>Beyond Code — Altynai Rgalbekova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("portfolio-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      var l = localStorage.getItem("portfolio-lang");
+      if (l === "kk" || l === "ru" || l === "en") document.documentElement.setAttribute("lang", l);
+    } catch (e) {}
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="/index.html">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </a>
+      <div class="header__controls">
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="/index.html" data-i18n="nav.overview">Overview</a></li>
+            <li><a class="site-nav__link" href="/engineering.html" data-i18n="nav.engineering">Engineering</a></li>
+            <li><a class="site-nav__link" href="/academics.html" data-i18n="nav.academics">Academics</a></li>
+            <li><a class="site-nav__link" href="/beyond-code.html" data-i18n="nav.beyond">Beyond Code</a></li>
+            <li><a class="site-nav__link site-nav__link--cta" href="/index.html#contact" data-i18n="nav.contact">Get in Touch</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn" data-lang-button="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" data-i18n-aria="theme.toLight" aria-label="Switch to light theme">
+          <i data-lucide="sun" class="theme-toggle__icon--sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="theme-toggle__icon--moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu" aria-label="Menu">
+          <i data-lucide="menu" class="nav-toggle__icon--open" aria-hidden="true"></i>
+          <i data-lucide="x" class="nav-toggle__icon--close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main" class="container editorial-main editorial-main--beyond">
+    <section aria-labelledby="places-title">
+      <div class="page-head">
+        <span class="stamp">[ 01. ]</span>
+        <h1 class="section__title" id="places-title" data-i18n="p4.placesLabel">Beloved Places</h1>
+      </div>
+      <div class="bento bento--places">
+        <article class="card place-card reveal">
+          <img class="place-card__image" src="./images/semey-irtysh.jpg" alt="" data-i18n-alt="p4.places.semey.imageAlt" loading="lazy" />
+          <div class="topo-wrap topo-wrap--river"><svg class="topo" viewBox="0 0 640 180" role="img" data-i18n-aria="p4.places.semey.topoAlt" aria-label="Minimal topographic line art inspired by the Irtysh River">
+            <g class="topo__flow" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M-20 45c70 30 98-28 166 4s91 38 150 2 93-30 150 1 112 24 220-12M-20 70c72 30 100-29 168 4s90 38 149 2 93-30 151 1 112 24 220-12M-20 96c72 30 100-29 168 4s90 38 149 2 93-30 151 1 112 24 220-12M-20 122c72 30 100-29 168 4s90 38 149 2 93-30 151 1 112 24 220-12M-20 148c72 30 100-29 168 4s90 38 149 2 93-30 151 1 112 24 220-12" /></g>
+            <path class="topo__ridge" d="M30 0c24 34 24 62 0 90s-24 57 0 90M58 0c24 34 24 62 0 90s-24 57 0 90" fill="none" stroke="currentColor" stroke-width="1" opacity=".45" />
+          </svg></div>
+          <span class="stamp" data-i18n="p4.places.semey.tag">[ SEMEY // HOMETOWN ]</span>
+          <h2 data-i18n="p4.places.semey.title">Semey — the Irtysh River</h2>
+          <p data-i18n="p4.places.semey.body"></p>
+        </article>
+        <article class="card place-card reveal">
+          <img class="place-card__image" src="./images/almaty-alatau.jpg" alt="" data-i18n-alt="p4.places.almaty.imageAlt" loading="lazy" />
+          <div class="topo-wrap topo-wrap--mountain"><svg class="topo" viewBox="0 0 640 180" role="img" data-i18n-aria="p4.places.almaty.topoAlt" aria-label="Minimal topographic line art inspired by the Trans-Ili Alatau">
+            <g class="topo__flow" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M-20 150 65 92l48 27 85-76 54 53 77-69 64 72 60-42 90 74 56-30M-20 166 65 108l48 27 85-76 54 53 77-69 64 72 60-42 90 74 56-30M-20 132 65 74l48 27 85-76 54 53 77-69 64 72 60-42 90 74 56-30M-20 115 65 57l48 27 85-76 54 53 77-69 64 72 60-42 90 74 56-30" /></g>
+            <path class="topo__ridge" d="m165 58 33-50 33 50M324 53l33-50 34 50M473 70l30-46 33 46" fill="none" stroke="currentColor" stroke-width="1" opacity=".55" />
+          </svg></div>
+          <span class="stamp" data-i18n="p4.places.almaty.tag">[ ALMATY // MOUNTAINS ]</span>
+          <h2 data-i18n="p4.places.almaty.title">Almaty — Trans-Ili Alatau</h2>
+          <p data-i18n="p4.places.almaty.body"></p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="shelf-title">
+      <div class="page-head">
+        <span class="stamp">[ 02. ]</span>
+        <h2 class="section__title" id="shelf-title" data-i18n="p4.shelf.label">Personal Reading Shelf</h2>
+        <p class="shelf__intro" data-i18n="p4.shelf.intro"></p>
+        <p class="shelf__hint" data-i18n="p4.shelf.hint"></p>
+      </div>
+      <div class="bento bento--books">
+        <button type="button" class="card book-card" data-book="0" aria-haspopup="dialog" aria-controls="book-modal">
+          <span class="book-cover__frame"><img class="book-cover__image" src="./images/books/jane-eyre.jpg" alt="" data-book-cover loading="lazy" /><span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" data-i18n="p4.shelf.featured.0.title">Jane Eyre</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span></span>
+          <span class="book-card__title" data-i18n="p4.shelf.featured.0.title">Jane Eyre</span><span class="book-card__author" data-i18n="p4.shelf.featured.0.author"></span>
+        </button>
+        <button type="button" class="card book-card" data-book="1" aria-haspopup="dialog" aria-controls="book-modal">
+          <span class="book-cover__frame"><img class="book-cover__image" src="./images/books/les-miserables.jpg" alt="" data-book-cover loading="lazy" /><span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" data-i18n="p4.shelf.featured.1.title">Les Misérables</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span></span>
+          <span class="book-card__title" data-i18n="p4.shelf.featured.1.title">Les Misérables</span><span class="book-card__author" data-i18n="p4.shelf.featured.1.author"></span>
+        </button>
+        <button type="button" class="card book-card" data-book="2" aria-haspopup="dialog" aria-controls="book-modal">
+          <span class="book-cover__frame"><img class="book-cover__image" src="./images/books/persuasion.jpg" alt="" data-book-cover loading="lazy" /><span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" data-i18n="p4.shelf.featured.2.title">Persuasion</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span></span>
+          <span class="book-card__title" data-i18n="p4.shelf.featured.2.title">Persuasion</span><span class="book-card__author" data-i18n="p4.shelf.featured.2.author"></span>
+        </button>
+        <button type="button" class="card book-card" data-book="3" aria-haspopup="dialog" aria-controls="book-modal">
+          <span class="book-cover__frame"><img class="book-cover__image" src="./images/books/north-and-south.jpg" alt="" data-book-cover loading="lazy" /><span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" data-i18n="p4.shelf.featured.3.title">North and South</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span></span>
+          <span class="book-card__title" data-i18n="p4.shelf.featured.3.title">North and South</span><span class="book-card__author" data-i18n="p4.shelf.featured.3.author"></span>
+        </button>
+        <button type="button" class="card book-card" data-book="4" aria-haspopup="dialog" aria-controls="book-modal">
+          <span class="book-cover__frame"><img class="book-cover__image" src="./images/books/age-of-innocence.jpg" alt="" data-book-cover loading="lazy" /><span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" data-i18n="p4.shelf.featured.4.title">The Age of Innocence</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span></span>
+          <span class="book-card__title" data-i18n="p4.shelf.featured.4.title">The Age of Innocence</span><span class="book-card__author" data-i18n="p4.shelf.featured.4.author"></span>
+        </button>
+      </div>
+      <div class="bento bento--reading-visuals">
+        <article class="card visual-card reveal">
+          <img class="visual-card__image" src="./images/reading-corner.jpg" alt="" data-i18n-alt="p4.visuals.readingAlt" loading="lazy" />
+          <h3 data-i18n="p4.visuals.readingTitle"></h3>
+          <p data-i18n="p4.visuals.readingNote"></p>
+        </article>
+        <article class="card visual-card reveal">
+          <img class="visual-card__image" src="./images/books-stack.jpg" alt="" data-i18n-alt="p4.visuals.booksAlt" loading="lazy" />
+          <h3 data-i18n="p4.visuals.booksTitle"></h3>
+        </article>
+      </div>
+      <h3 class="eyebrow eyebrow--shelf" data-i18n="p4.shelf.moreLabel">Also on the shelf</h3>
+      <ul class="shelf-rows">
+        <li class="shelf-row"><span class="shelf-row__title" data-i18n="p4.shelf.more.0.title"></span><span class="shelf-row__author" data-i18n="p4.shelf.more.0.author"></span></li>
+        <li class="shelf-row"><span class="shelf-row__title" data-i18n="p4.shelf.more.1.title"></span><span class="shelf-row__author" data-i18n="p4.shelf.more.1.author"></span></li>
+        <li class="shelf-row"><span class="shelf-row__title" data-i18n="p4.shelf.more.2.title"></span><span class="shelf-row__author" data-i18n="p4.shelf.more.2.author"></span></li>
+        <li class="shelf-row"><span class="shelf-row__title" data-i18n="p4.shelf.more.3.title"></span><span class="shelf-row__author" data-i18n="p4.shelf.more.3.author"></span></li>
+        <li class="shelf-row"><span class="shelf-row__title" data-i18n="p4.shelf.more.4.title"></span><span class="shelf-row__author" data-i18n="p4.shelf.more.4.author"></span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="gallery-title">
+      <div class="page-head">
+        <span class="stamp">[ 03. ]</span>
+        <h2 class="section__title" id="gallery-title" data-i18n="p4.gallery.label"></h2>
+        <p class="gallery-intro" data-i18n="p4.gallery.intro"></p>
+      </div>
+      <div class="filters filters--gallery" role="group" data-i18n-aria="p4.gallery.filterGroup" aria-label="Gallery categories">
+        <button type="button" class="filter-btn is-active" data-gallery-filter="all" aria-pressed="true" data-i18n="p4.gallery.filters.all"></button>
+        <button type="button" class="filter-btn" data-gallery-filter="nature" aria-pressed="false" data-i18n="p4.gallery.filters.nature"></button>
+        <button type="button" class="filter-btn" data-gallery-filter="mosaics" aria-pressed="false" data-i18n="p4.gallery.filters.mosaics"></button>
+        <button type="button" class="filter-btn" data-gallery-filter="baking" aria-pressed="false" data-i18n="p4.gallery.filters.baking"></button>
+      </div>
+      <div class="bento bento--gallery">
+        <button type="button" class="card gallery-card reveal" data-gallery-index="0" data-gallery-category="nature" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/ice-cavern-1.jpg" alt="" data-i18n-alt="p4.gallery.items.0.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.0.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="1" data-gallery-category="nature" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/ice-arch-2.jpg" alt="" data-i18n-alt="p4.gallery.items.1.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.1.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="2" data-gallery-category="nature" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/ice-slope-3.jpg" alt="" data-i18n-alt="p4.gallery.items.2.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.2.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="3" data-gallery-category="mosaics" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/mosaic-jellyfish.jpg" alt="" data-i18n-alt="p4.gallery.items.3.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.3.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="4" data-gallery-category="mosaics" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/mosaic-waterfall.jpg" alt="" data-i18n-alt="p4.gallery.items.4.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.4.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="5" data-gallery-category="mosaics" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/mosaic-detail.jpg" alt="" data-i18n-alt="p4.gallery.items.5.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.5.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="6" data-gallery-category="baking" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/baking-cinnamon-rolls.jpg" alt="" data-i18n-alt="p4.gallery.items.6.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.6.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="7" data-gallery-category="baking" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/baking-berry-danishes.jpg" alt="" data-i18n-alt="p4.gallery.items.7.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.7.title"></span></button>
+        <button type="button" class="card gallery-card reveal" data-gallery-index="8" data-gallery-category="baking" aria-haspopup="dialog" aria-controls="gallery-modal"><img src="./images/baking-raspberry-tart.jpg" alt="" data-i18n-alt="p4.gallery.items.8.alt" loading="lazy" /><span class="gallery-card__title" data-i18n="p4.gallery.items.8.title"></span></button>
+      </div>
+    </section>
+
+    <section aria-labelledby="life-title">
+      <div class="page-head">
+        <span class="stamp">[ 04. ]</span>
+        <h2 class="section__title" id="life-title" data-i18n="p4.lifeLabel">Cinema, Music, Crafts &amp; Family</h2>
+      </div>
+      <div class="bento bento--life">
+        <article class="card reveal"><img class="visual-card__image" src="./images/cinema-mood.jpg" alt="" data-i18n-alt="p4.visuals.cinemaAlt" loading="lazy" /><i data-lucide="clapperboard" aria-hidden="true"></i><h2 data-i18n="p4.cinema.label">Cinema</h2><p data-i18n="p4.cinema.body"></p></article>
+        <article class="card reveal"><img class="visual-card__image" src="./images/music-vibe.jpg" alt="" data-i18n-alt="p4.visuals.musicAlt" loading="lazy" /><i data-lucide="headphones" aria-hidden="true"></i><h2 data-i18n="p4.music.label">Music Playlist</h2><div class="artist-picker" role="group" aria-label="Choose an artist" data-i18n-aria="p4.music.artistGroup">
+          <button type="button" class="artist-chip is-selected" data-artist="0" data-i18n="p4.music.artists.0" aria-pressed="true"></button>
+          <button type="button" class="artist-chip" data-artist="1" data-i18n="p4.music.artists.1" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="2" data-i18n="p4.music.artists.2" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="3" data-i18n="p4.music.artists.3" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="4" data-i18n="p4.music.artists.4" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="5" data-i18n="p4.music.artists.5" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="6" data-i18n="p4.music.artists.6" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="7" data-i18n="p4.music.artists.7" aria-pressed="false"></button>
+          <button type="button" class="artist-chip" data-artist="8" data-i18n="p4.music.artists.8" aria-pressed="false"></button>
+        </div><p class="artist-mood" id="artist-mood" aria-live="polite" data-i18n="p4.music.moods.0"></p></article>
+        <article class="card reveal"><img class="visual-card__image" src="./images/crafts-tech.jpg" alt="" data-i18n-alt="p4.visuals.craftsAlt" loading="lazy" /><i data-lucide="sparkles" aria-hidden="true"></i><h2 data-i18n="p4.crafts.label">Creative Crafts &amp; Tech Curiosity</h2><p data-i18n="p4.crafts.body"></p></article>
+        <article class="card reveal"><img class="visual-card__image" src="./images/family-walks.jpg" alt="" data-i18n-alt="p4.visuals.familyAlt" loading="lazy" /><i data-lucide="footprints" aria-hidden="true"></i><h2 data-i18n="p4.family.label">Family &amp; Walks</h2><p data-i18n="p4.family.body"></p></article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="book-modal" hidden>
+    <div class="modal__backdrop" data-modal-close aria-hidden="true"></div>
+    <section class="modal__panel modal__panel--book" role="dialog" aria-modal="true" aria-labelledby="book-modal-title" aria-describedby="book-modal-reflection">
+      <button type="button" class="modal__close" data-modal-close data-i18n-aria="p4.shelf.close" aria-label="Close"><i data-lucide="x" aria-hidden="true"></i></button>
+      <div class="book-modal__layout">
+        <figure class="book-cover__frame book-modal__cover-frame">
+          <img class="book-cover__image" id="book-modal-cover" src="./images/books/jane-eyre.jpg" alt="" />
+          <span class="book-cover__fallback" aria-hidden="true"><span class="book-cover__fallback-title" id="book-modal-fallback-title">Jane Eyre</span><span class="book-cover__fallback-note" data-i18n="p4.shelf.coverFallback">Cover image unavailable</span></span>
+        </figure>
+        <div class="book-modal__details">
+          <span class="modal__eyebrow" data-i18n="p4.shelf.label">Personal Reading Shelf</span>
+          <h3 id="book-modal-title"></h3>
+          <p class="modal__author" id="book-modal-author"></p>
+          <p class="book-modal__genre" id="book-modal-genre"></p>
+          <p class="book-modal__reflection" id="book-modal-reflection"></p>
+          <p class="book-modal__edition"><span data-i18n="p4.shelf.editionLabel">Edition</span><span id="book-modal-edition"></span></p>
+          <p class="book-modal__source"><span data-i18n="p4.shelf.sourceLabel">Image source:</span> <a id="book-modal-source" href="https://openroadmedia.com/ebook/jane-eyre/9781453265178" target="_blank" rel="noopener noreferrer">Open Road Media</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal modal--gallery" id="gallery-modal" hidden>
+    <div class="modal__backdrop" data-gallery-close aria-hidden="true"></div>
+    <section class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="gallery-modal-title" aria-describedby="gallery-modal-note">
+      <button type="button" class="modal__close" data-gallery-close data-i18n-aria="p4.gallery.close" aria-label="Close gallery note"><i data-lucide="x" aria-hidden="true"></i></button>
+      <span class="modal__eyebrow" id="gallery-modal-category"></span>
+      <h3 id="gallery-modal-title"></h3>
+      <img class="gallery-modal__image" id="gallery-modal-image" src="./images/ice-cavern-1.jpg" alt="" data-i18n-alt="p4.gallery.items.0.alt" />
+      <p class="modal__reflection" id="gallery-modal-note"></p>
+      <div class="gallery-modal__controls">
+        <button type="button" class="btn btn--secondary" data-gallery-prev data-i18n-aria="p4.gallery.previous" aria-label="Previous card"><i data-lucide="arrow-left" aria-hidden="true"></i><span data-i18n="p4.gallery.previous"></span></button>
+        <button type="button" class="btn btn--secondary" data-gallery-next data-i18n-aria="p4.gallery.next" aria-label="Next card"><span data-i18n="p4.gallery.next"></span><i data-lucide="arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </section>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-hidden="true" tabindex="-1" data-i18n-aria="p4.backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i><span data-i18n="p4.backToTop">Back to top</span>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand"><span class="brand__name">altynai.</span><span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span></div>
+      <div class="site-footer__links">
+        <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">GitLab</a>
+        <a href="mailto:altynaiserikqyzyy@gmail.com">altynaiserikqyzyy@gmail.com</a>
+      </div>
+      <p class="site-footer__copy" data-i18n="footer.rights">© 2026 Altynai Rgalbekova. Personal portfolio.</p>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</body>
+</html>

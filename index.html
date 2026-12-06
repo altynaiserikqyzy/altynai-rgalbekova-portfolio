@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en" data-page="index" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal academic portfolio of Altynai Rgalbekova — Java Backend Developer & KBTU Information Systems student." />
+  <title>Altynai Rgalbekova — Java Backend Developer & KBTU IS Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("portfolio-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      var l = localStorage.getItem("portfolio-lang");
+      if (l === "kk" || l === "ru" || l === "en") document.documentElement.setAttribute("lang", l);
+    } catch (e) {}
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="/index.html">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </a>
+      <div class="header__controls">
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="/index.html" data-i18n="nav.overview">Overview</a></li>
+            <li><a class="site-nav__link" href="/engineering.html" data-i18n="nav.engineering">Engineering</a></li>
+            <li><a class="site-nav__link" href="/academics.html" data-i18n="nav.academics">Academics</a></li>
+            <li><a class="site-nav__link" href="/beyond-code.html" data-i18n="nav.beyond">Beyond Code</a></li>
+            <li><a class="site-nav__link site-nav__link--cta" href="/index.html#contact" data-i18n="nav.contact">Get in Touch</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn" data-lang-button="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <i data-lucide="sun" class="theme-toggle__icon--sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="theme-toggle__icon--moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+          <i data-lucide="menu" class="nav-toggle__icon--open" aria-hidden="true"></i>
+          <i data-lucide="x" class="nav-toggle__icon--close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main" class="container editorial-main editorial-main--home">
+
+    <section class="editorial-hero section-hero" aria-labelledby="hero-title">
+      <div class="editorial-hero__copy reveal">
+        <span class="stamp" data-i18n="p1.hero.stamp">[ JAVA BACKEND // KBTU IS ]</span>
+        <h1 class="hero__headline" id="hero-title" data-i18n="p1.hero.name">Altynai Rgalbekova</h1>
+        <p class="hero__subtitle" data-i18n="p1.hero.subtitle"></p>
+        <p class="hero__summary" data-i18n="p1.hero.summary"></p>
+        <div class="editorial-hero__actions">
+          <a class="btn btn--primary" href="/engineering.html"><span data-i18n="p1.hero.projectsCta">Explore my work</span><i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          <a class="btn btn--secondary" href="#contact" data-i18n="p1.hero.contactCta">Get in touch</a>
+        </div>
+      </div>
+      <figure class="editorial-hero__portrait reveal">
+        <div class="editorial-hero__image-frame"><img class="hero-portrait" src="./images/hero-portrait.jpg" alt="" data-i18n-alt="p1.hero.portraitAlt" fetchpriority="high" /></div>
+        <figcaption><span class="stamp">[ SEMEY — ALMATY ]</span><span class="editorial-hero__index">01 / 04</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="focus-strip reveal" aria-label="Core technology stack">
+      <p class="eyebrow" data-i18n="p1.hero.stackLabel"></p>
+      <ul class="chips" data-i18n-list="p1.hero.chips"></ul>
+    </section>
+
+    <section class="editorial-origin" aria-label="Personal background">
+      <article class="editorial-note reveal">
+        <span class="stamp" data-i18n="p1.origin.stamp">[ SEMEY // ALMATY ]</span>
+        <h2 data-i18n="p1.origin.title"></h2>
+        <p data-i18n="p1.origin.body"></p>
+      </article>
+      <article class="editorial-note editorial-note--quote reveal">
+        <span class="eyebrow" data-i18n="p1.motto.label"></span>
+        <blockquote data-i18n="p1.motto.quote"></blockquote>
+        <p class="motto__reflection" data-i18n="p1.motto.reflection"></p>
+      </article>
+    </section>
+
+    <section class="editorial-explore" aria-labelledby="explore-title">
+      <div class="page-head">
+        <span class="stamp">[ 01. ]</span>
+        <h2 class="section__title" id="explore-title" data-i18n="p1.tilesLabel"></h2>
+      </div>
+      <ul class="bento bento--tiles">
+        <li><a class="card tile editorial-link reveal" href="/engineering.html">
+          <span class="tile__num">01</span>
+          <h3 data-i18n="p1.tiles.engineering.title"></h3>
+          <p data-i18n="p1.tiles.engineering.desc"></p>
+          <span class="tile__cta"><span data-i18n="p1.tiles.engineering.cta"></span> &rarr;</span>
+        </a></li>
+        <li><a class="card tile editorial-link reveal" href="/academics.html">
+          <span class="tile__num">02</span>
+          <h3 data-i18n="p1.tiles.academics.title"></h3>
+          <p data-i18n="p1.tiles.academics.desc"></p>
+          <span class="tile__cta"><span data-i18n="p1.tiles.academics.cta"></span> &rarr;</span>
+        </a></li>
+        <li><a class="card tile editorial-link reveal" href="/beyond-code.html">
+          <span class="tile__num">03</span>
+          <h3 data-i18n="p1.tiles.beyond.title"></h3>
+          <p data-i18n="p1.tiles.beyond.desc"></p>
+          <span class="tile__cta"><span data-i18n="p1.tiles.beyond.cta"></span> &rarr;</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT & PRIVACY ============ -->
+    <section id="contact" class="section-contact" aria-labelledby="contact-title">
+      <div class="page-head">
+        <span class="eyebrow" data-i18n="p1.contact.label"></span>
+        <h2 class="section__title" id="contact-title" data-i18n="p1.contact.title"></h2>
+      </div>
+
+      <div class="bento bento--contact">
+        <article class="card reveal">
+          <span class="eyebrow" data-i18n="p1.contact.emailLabel"></span>
+          <p class="contact__email">altynaiserikqyzyy@gmail.com</p>
+          <button type="button" id="copy-email" class="btn btn--secondary">
+            <i data-lucide="copy" aria-hidden="true"></i>
+            <span data-i18n="p1.contact.copy"></span>
+          </button>
+          <p id="copy-feedback" class="form__feedback" aria-live="polite"></p>
+
+          <div class="contact__links">
+            <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="github" aria-hidden="true"></i><span data-i18n="p1.contact.github"></span>
+            </a>
+            <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="gitlab" aria-hidden="true"></i><span data-i18n="p1.contact.gitlab"></span>
+            </a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <form id="contact-form" novalidate>
+            <div class="form__field">
+              <label for="cf-name" data-i18n="p1.contact.nameLabel"></label>
+              <input type="text" id="cf-name" name="name" autocomplete="name" data-i18n-placeholder="p1.contact.namePlaceholder" />
+              <p id="cf-name-error" class="form__error" aria-live="polite"></p>
+            </div>
+            <div class="form__field">
+              <label for="cf-message" data-i18n="p1.contact.messageLabel"></label>
+              <textarea id="cf-message" name="message" rows="5" data-i18n-placeholder="p1.contact.messagePlaceholder"></textarea>
+              <p id="cf-message-error" class="form__error" aria-live="polite"></p>
+            </div>
+            <button type="submit" class="btn btn--primary">
+              <span data-i18n="p1.contact.submit"></span>
+              <i data-lucide="send" aria-hidden="true"></i>
+            </button>
+          </form>
+        </article>
+
+        <article class="card card--privacy reveal">
+          <span class="eyebrow" data-i18n="p1.contact.privacyLabel"></span>
+          <p data-i18n="p1.contact.privacy"></p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">GitLab</a>
+        <a href="mailto:altynaiserikqyzyy@gmail.com">altynaiserikqyzyy@gmail.com</a>
+      </div>
+      <p class="site-footer__copy" data-i18n="footer.rights">© 2026 Altynai Rgalbekova. Personal portfolio.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-page="academics" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Education, KBTU coursework, and future roadmap of Altynai Rgalbekova." />
+  <title>Academics — Altynai Rgalbekova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("portfolio-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      var l = localStorage.getItem("portfolio-lang");
+      if (l === "kk" || l === "ru" || l === "en") document.documentElement.setAttribute("lang", l);
+    } catch (e) {}
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="/index.html">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </a>
+      <div class="header__controls">
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="/index.html" data-i18n="nav.overview">Overview</a></li>
+            <li><a class="site-nav__link" href="/engineering.html" data-i18n="nav.engineering">Engineering</a></li>
+            <li><a class="site-nav__link" href="/academics.html" data-i18n="nav.academics">Academics</a></li>
+            <li><a class="site-nav__link" href="/beyond-code.html" data-i18n="nav.beyond">Beyond Code</a></li>
+            <li><a class="site-nav__link site-nav__link--cta" href="/index.html#contact" data-i18n="nav.contact">Get in Touch</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn" data-lang-button="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <i data-lucide="sun" class="theme-toggle__icon--sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="theme-toggle__icon--moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+          <i data-lucide="menu" class="nav-toggle__icon--open" aria-hidden="true"></i>
+          <i data-lucide="x" class="nav-toggle__icon--close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main" class="container editorial-main editorial-main--academics">
+
+    <!-- ============ EDUCATION ============ -->
+    <section aria-labelledby="edu-title">
+      <div class="page-head">
+        <span class="stamp">[ 01. ]</span>
+        <h1 class="section__title" id="edu-title" data-i18n="p3.eduLabel">Education</h1>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <article class="card">
+            <h2 data-i18n="p3.edu.0.name"></h2>
+            <p class="timeline__org" data-i18n="p3.edu.0.degree"></p>
+            <p class="timeline__meta" data-i18n="p3.edu.0.meta"></p>
+          </article>
+        </li>
+        <li class="timeline__item reveal">
+          <article class="card">
+            <h2 data-i18n="p3.edu.1.name"></h2>
+            <p class="timeline__org" data-i18n="p3.edu.1.degree"></p>
+            <p class="timeline__meta" data-i18n="p3.edu.1.meta"></p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ KBTU SUBJECTS ============ -->
+    <section aria-labelledby="subjects-title">
+      <div class="page-head">
+        <span class="stamp">[ 02. ]</span>
+        <h2 class="section__title" id="subjects-title" data-i18n="p3.subjectsLabel"></h2>
+      </div>
+
+      <div class="bento bento--courses">
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.0.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusDone"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.0.title"></h3>
+          <p data-i18n="p3.subjects.0.desc"></p>
+        </article>
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.1.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusDone"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.1.title"></h3>
+          <p data-i18n="p3.subjects.1.desc"></p>
+        </article>
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.2.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusDone"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.2.title"></h3>
+          <p data-i18n="p3.subjects.2.desc"></p>
+        </article>
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.3.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusDone"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.3.title"></h3>
+          <p data-i18n="p3.subjects.3.desc"></p>
+        </article>
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.4.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusNow"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.4.title"></h3>
+          <p data-i18n="p3.subjects.4.desc"></p>
+        </article>
+        <article class="card course-card reveal">
+          <div class="course-card__head">
+            <span class="badge" data-i18n="p3.subjects.5.code"></span>
+            <span class="badge stamp--inverted" data-i18n="p3.statusNow"></span>
+          </div>
+          <h3 data-i18n="p3.subjects.5.title"></h3>
+          <p data-i18n="p3.subjects.5.desc"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FUTURE ROADMAP ============ -->
+    <section aria-labelledby="roadmap-title">
+      <div class="page-head">
+        <span class="stamp">[ 03. ]</span>
+        <h2 class="section__title" id="roadmap-title" data-i18n="p3.roadmapLabel"></h2>
+      </div>
+
+      <div class="bento bento--tiles">
+        <article class="card tile reveal">
+          <span class="tile__num">01</span>
+          <h3 data-i18n="p3.roadmap.0.title"></h3>
+          <p data-i18n="p3.roadmap.0.desc"></p>
+        </article>
+        <article class="card tile reveal">
+          <span class="tile__num">02</span>
+          <h3 data-i18n="p3.roadmap.1.title"></h3>
+          <p data-i18n="p3.roadmap.1.desc"></p>
+        </article>
+        <article class="card tile reveal">
+          <span class="tile__num">03</span>
+          <h3 data-i18n="p3.roadmap.2.title"></h3>
+          <p data-i18n="p3.roadmap.2.desc"></p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-hidden="true" tabindex="-1" data-i18n-aria="p4.backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i><span data-i18n="p4.backToTop">Back to top</span>
+  </button>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">GitLab</a>
+        <a href="mailto:altynaiserikqyzyy@gmail.com">altynaiserikqyzyy@gmail.com</a>
+      </div>
+      <p class="site-footer__copy" data-i18n="footer.rights">© 2026 Altynai Rgalbekova. Personal portfolio.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</body>
+</html>

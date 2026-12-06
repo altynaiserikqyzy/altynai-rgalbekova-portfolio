@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-page="engineering" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Practical engineering experience, projects, and skills of Altynai Rgalbekova." />
+  <title>Engineering — Altynai Rgalbekova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <script>
+    try {
+      var t = localStorage.getItem("portfolio-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      var l = localStorage.getItem("portfolio-lang");
+      if (l === "kk" || l === "ru" || l === "en") document.documentElement.setAttribute("lang", l);
+    } catch (e) {}
+  </script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="/index.html">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </a>
+      <div class="header__controls">
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="/index.html" data-i18n="nav.overview">Overview</a></li>
+            <li><a class="site-nav__link" href="/engineering.html" data-i18n="nav.engineering">Engineering</a></li>
+            <li><a class="site-nav__link" href="/academics.html" data-i18n="nav.academics">Academics</a></li>
+            <li><a class="site-nav__link" href="/beyond-code.html" data-i18n="nav.beyond">Beyond Code</a></li>
+            <li><a class="site-nav__link site-nav__link--cta" href="/index.html#contact" data-i18n="nav.contact">Get in Touch</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn" data-lang-button="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="ru" aria-pressed="false">РУС</button>
+          <button type="button" class="lang-switch__btn" data-lang-button="en" aria-pressed="false">ENG</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+          <i data-lucide="sun" class="theme-toggle__icon--sun" aria-hidden="true"></i>
+          <i data-lucide="moon" class="theme-toggle__icon--moon" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+          <i data-lucide="menu" class="nav-toggle__icon--open" aria-hidden="true"></i>
+          <i data-lucide="x" class="nav-toggle__icon--close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main" class="container editorial-main editorial-main--engineering">
+
+    <!-- ============ EXPERIENCE TIMELINE ============ -->
+    <section aria-labelledby="exp-title">
+      <div class="page-head">
+        <span class="stamp">[ 01. ]</span>
+        <h1 class="section__title" id="exp-title" data-i18n="p2.heading">Practical Engineering Experience</h1>
+        <p class="page-head__note" data-i18n="p2.note"></p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <article class="card">
+            <h2 data-i18n="p2.jobs.0.role"></h2>
+            <p class="timeline__org" data-i18n="p2.jobs.0.org"></p>
+            <p class="timeline__meta" data-i18n="p2.jobs.0.meta"></p>
+            <span class="badge" data-i18n="p2.jobs.0.badge"></span>
+            <ul class="bullets">
+              <li data-i18n="p2.jobs.0.bullets.0"></li>
+              <li data-i18n="p2.jobs.0.bullets.1"></li>
+              <li data-i18n="p2.jobs.0.bullets.2"></li>
+            </ul>
+          </article>
+        </li>
+        <li class="timeline__item reveal">
+          <article class="card">
+            <h2 data-i18n="p2.jobs.1.role"></h2>
+            <p class="timeline__org" data-i18n="p2.jobs.1.org"></p>
+            <p class="timeline__meta" data-i18n="p2.jobs.1.meta"></p>
+            <span class="badge" data-i18n="p2.jobs.1.badge"></span>
+            <ul class="bullets">
+              <li data-i18n="p2.jobs.1.bullets.0"></li>
+              <li data-i18n="p2.jobs.1.bullets.1"></li>
+              <li data-i18n="p2.jobs.1.bullets.2"></li>
+            </ul>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ FILTERABLE PROJECTS ============ -->
+    <section aria-labelledby="projects-title">
+      <div class="page-head">
+        <span class="stamp">[ 02. ]</span>
+        <h2 class="section__title" id="projects-title" data-i18n="p2.projectsLabel"></h2>
+      </div>
+
+      <div class="filters" role="group" aria-label="Project category filter">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="p2.filters.all"></button>
+        <button type="button" class="filter-btn" data-filter="java" aria-pressed="false" data-i18n="p2.filters.java"></button>
+        <button type="button" class="filter-btn" data-filter="python" aria-pressed="false" data-i18n="p2.filters.python"></button>
+        <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false" data-i18n="p2.filters.frontend"></button>
+      </div>
+
+      <div class="bento bento--projects">
+        <article class="card project-card reveal" data-category="java">
+          <div class="project-card__head">
+            <h3 data-i18n="p2.items.0.title"></h3>
+            <a class="project-card__link" data-i18n-aria="p2.projectLinkAria" href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="project-card__stack" data-i18n="p2.items.0.stack"></p>
+          <p data-i18n="p2.items.0.desc"></p>
+        </article>
+
+        <article class="card project-card reveal" data-category="python">
+          <div class="project-card__head">
+            <h3 data-i18n="p2.items.1.title"></h3>
+            <a class="project-card__link" data-i18n-aria="p2.projectLinkAria" href="https://github.com/altynaiserikqyzy/Doctor-Appointment-Online-System" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="project-card__stack" data-i18n="p2.items.1.stack"></p>
+          <p data-i18n="p2.items.1.desc"></p>
+        </article>
+
+        <article class="card project-card reveal" data-category="python">
+          <div class="project-card__head">
+            <h3 data-i18n="p2.items.2.title"></h3>
+            <a class="project-card__link" data-i18n-aria="p2.projectLinkAria" href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="project-card__stack" data-i18n="p2.items.2.stack"></p>
+          <p data-i18n="p2.items.2.desc"></p>
+        </article>
+
+        <article class="card project-card reveal" data-category="frontend">
+          <div class="project-card__head">
+            <h3 data-i18n="p2.items.3.title"></h3>
+            <a class="project-card__link" data-i18n-aria="p2.projectLinkAria" href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="project-card__stack" data-i18n="p2.items.3.stack"></p>
+          <p data-i18n="p2.items.3.desc"></p>
+        </article>
+
+        <article class="card project-card reveal" data-category="frontend">
+          <div class="project-card__head">
+            <h3 data-i18n="p2.items.4.title"></h3>
+            <a class="project-card__link" data-i18n-aria="p2.projectLinkAria" href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">
+              <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p class="project-card__stack" data-i18n="p2.items.4.stack"></p>
+          <p data-i18n="p2.items.4.desc"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS MATRIX ============ -->
+    <section aria-labelledby="skills-title">
+      <div class="page-head">
+        <span class="stamp">[ 03. ]</span>
+        <h2 class="section__title" id="skills-title" data-i18n="p2.skills.label"></h2>
+      </div>
+
+      <div class="bento bento--skills">
+        <article class="card reveal">
+          <h3 data-i18n="p2.skills.coreTitle"></h3>
+          <ul class="chips" data-i18n-list="p2.skills.core"></ul>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="p2.skills.infraTitle"></h3>
+          <ul class="chips" data-i18n-list="p2.skills.infra"></ul>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="p2.skills.softTitle"></h3>
+          <ul class="chips" data-i18n-list="p2.skills.soft"></ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-hidden="true" tabindex="-1" data-i18n-aria="p4.backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i><span data-i18n="p4.backToTop">Back to top</span>
+  </button>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__name">altynai.</span>
+        <span class="brand__tag" data-i18n="brand.tag">PORTFOLIO // 2026</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="https://github.com/altynaiserikqyzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://gitlab.com/altynaiserikqyzy-group" target="_blank" rel="noopener noreferrer">GitLab</a>
+        <a href="mailto:altynaiserikqyzyy@gmail.com">altynaiserikqyzyy@gmail.com</a>
+      </div>
+      <p class="site-footer__copy" data-i18n="footer.rights">© 2026 Altynai Rgalbekova. Personal portfolio.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</body>
+</html>
